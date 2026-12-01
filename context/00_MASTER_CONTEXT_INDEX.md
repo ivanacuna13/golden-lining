@@ -43,6 +43,9 @@ produce on-brand, on-strategy content without additional background.
 | 09 Competitive Landscape | Cardone, PBD, Hormozi, Gary Vee, Dan Pena; the open lane | Positioning |
 | 10 Deliverables Roadmap | What comes next and in what order | Planning, sequencing |
 | Context Collection Checklist | What info is still needed from Kush | Onboarding, gap-filling |
+| PLAYBOOK.md (repo root) | Ivan's rules, Kush's voice, the current script format, every lesson learned. Wins over older docs | Always, before writing |
+| context/sources/2026-10-01_KUSH_BACKGROUND_NOTES.md | Hotel-by-hotel facts from the Amarillo tour; wins on fact conflicts | Any fact about a specific hotel |
+| calls/ | Notes from later calls with Kush (Nov 30: his real day, filming rules) | Day-in-the-life content, filming plans |
 | Channel Brain (~/workspace/kush-golden-lining/CHANNEL_BRAIN.md) | Evidence record from the 221-video channel scrape: stories, voice, keepers, quarantine | Any claim about his past, stories, or voice |
 
 ## THE ONE RULE THAT OVERRIDES EVERYTHING
