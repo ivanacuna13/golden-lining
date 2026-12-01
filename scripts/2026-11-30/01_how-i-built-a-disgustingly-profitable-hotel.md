@@ -8,6 +8,9 @@ Filmed at Kush's most profitable hotel. Three stops, three decisions that made i
 - **Where:** your most profitable hotel. Hook out front, then each stop where it says.
 - **How each stop works:** "The decision" is what you're explaining. The prompts pull the story out of you. "Lesson for the viewer" is where you turn what you just showed into something they can do in their own business.
 - **Length:** about 3 minutes a stop, around 10 minutes total.
+- **Out front:** open and close in the same spot, a clean symmetrical shot with the hotel behind you.
+- **Moving between stops:** on the last "Say to end it" line, the camera swings off you. The next stop opens with the camera swinging back on.
+- **Edit:** keep it simple. Normal cuts, B-roll and captions.
 
 ## Hook (out front, word for word)
 
@@ -97,7 +100,9 @@ If that number's off, nothing else I show you matters.
 
 "If it's not, nothing else matters."
 
-## Close (word for word)
+"So let's go back out front."
+
+## Close (back out front, word for word)
 
 > Note for Kush, don't read this on camera: the recap is our best guess at your answers. Change any line so it matches what you said above.
 

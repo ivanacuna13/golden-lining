@@ -18,7 +18,9 @@ Every script written for Kush so far, oldest first. Before writing a new one, ch
 | 04 | How a $___ Hotel Portfolio Is Preparing for 2027 | Back office, a property, the build |
 | 05 | Watch Me Build a 150,000 Sq Ft Hotel (Day in the Life) | SpringHill / Residence Inn job site |
 | 06 | 48 Hours in My Life Running an 8 Figure Hotel Portfolio | Home, the hotels, the office |
+| 07 | How Much Does a Hotel Really Make? | Mic'd up at the 150,000 sq ft project |
+| 08 | B-roll Shot List (Amarillo, Dec 3 to 5) | Everywhere |
 
-The live versions are in the Claude Doc "Kush Scripts 11/30" (one tab per script). These files are copies from November 30; if they differ, the doc is newer. The September and October batches came from the Google Docs "Kush Scripts 9/24" and "Kush Scripts 10/14".
+PDFs of each one for the editors are in `2026-11-30/pdf/`. The live versions are in the Claude Doc "Kush Scripts 11/30" (one tab per script). These files are copies from November 30; if they differ, the doc is newer. The September and October batches came from the Google Docs "Kush Scripts 9/24" and "Kush Scripts 10/14".
 
 How these are written: `../PLAYBOOK.md`.

@@ -12,6 +12,26 @@ Camera stays with Kush for two straight days. Hotel rounds, the money, the job s
 - **Money:** give ranges, never the exact number.
 - **The prompts are a backup.** Use them when the day goes quiet or the camera needs you to explain what it's seeing.
 - **Length:** cut down to around 10 minutes.
+- **One more wow:** besides the house and the 150,000 sq ft build, what's one more thing worth showing? A favorite restaurant, a nice dinner, your gym, your garage. Tell the videographer and he'll fit it in.
+- **Teaching stops:** one to three times over the 48 hours, stop and teach for a minute. The questions are in "Teaching stops" below.
+- **Where to look:** at the camera or at the videographer. Either works, and mixing it up is fine.
+
+## Teaching stops (one to three, anywhere in the 48 hours)
+
+**Film:** right after something happens. Sit down in a hotel lobby, or pull over in the car. The editor drops these in where they fit.
+
+**Talk through, right after something happens:**
+
+- What just happened?
+- Why does it matter?
+- What can someone learn from it?
+
+**Once, near the end:**
+
+- What keeps you doing this?
+- What would you tell someone who's just getting started?
+
+**Lesson for the viewer:** each stop ends on one thing they can use in their own business.
 
 ## Hook (word for word)
 
@@ -21,7 +41,7 @@ Eight hotels that never close. A crew framing a hundred-and-fifty-thousand-squar
 
 For the next 48 hours, you're coming with me.
 
-You'll see how my mornings start with my kids, how I walk a hotel, the reviews I read first, and what keeps me up at night.
+You'll see inside my house, how my mornings start with my kids, how I walk a hotel, the reviews I read first, and what keeps me up at night.
 
 People see the buildings. They don't see the days.
 
@@ -30,6 +50,27 @@ If you want to own something one day, this is what the job actually looks like.
 And I'll promise you one thing: somewhere in these 48 hours, something's going to go wrong.
 
 You'll see exactly what I do about it.
+
+## The house
+
+**Film:** a walk through the house, ending at your office between the kids' room and the master bedroom
+
+**If you need a prompt:**
+
+- What did you put in this house that most houses don't have?
+- Why does your office sit between your kids' room and your bedroom?
+- Why are the office doors so thick, and why are they hidden?
+- Tell the story behind one room in this house.
+
+**Lesson for the viewer:** tell them what's worth spending on once the business can pay for it, and what isn't.
+
+**Say to end it:**
+
+"That's the house."
+
+"Now let me show you how every day in it starts."
+
+> Note for Kush, don't read this on camera: only show the rooms you're comfortable putting on YouTube.
 
 ## Before the phone rings
 
