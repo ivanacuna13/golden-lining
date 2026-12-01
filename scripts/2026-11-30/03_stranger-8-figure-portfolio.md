@@ -1,10 +1,13 @@
 # I Helped a Stranger Build an 8 Figure Hotel Portfolio in 10 Minutes
 
-Kush and his videographer, playing a complete beginner, sit down in front of one of Kush's hotels. The beginner asks how to build a hotel portfolio from nothing, and Kush answers round by round.
+Kush and his videographer, playing a complete beginner, sit down at one of Kush's hotels with the hotel working around them. The beginner asks how to build a hotel portfolio from nothing, and Kush answers round by round.
 
 ## Before you film
 
-- **Who's in it:** Kush and the videographer, both on camera, with one of your hotels behind you.
+- **Who's in it:** Kush and the videographer, both on camera.
+- **Where:** the hotel lobby or its sit-down restaurant area, or two lawn chairs in the hotel parking lot with the hotel behind you. Not the home studio. The hotel in the background is what nobody else can copy.
+- **The iPad (optional):** when an answer has numbers or steps, draw it out on your iPad with the Apple Pencil. Screen-record it so the editor can lay the drawing over the shot.
+- **Cameras and edit:** one wide shot of both of you, cropped in for a close-up on each. The edit is simple cuts between those three. No heavy effects.
 - **Word for word:** Kush's hook, close, and the "Say to end it" line after each round.
 - **The videographer** asks the question at the top of each round. He can put it in his own words, and should push back when an answer is vague. If he wouldn't understand it, neither will the viewer.
 - **Kush answers** like the kid is starting tomorrow: what he'd tell him to do, then proof from your own life.

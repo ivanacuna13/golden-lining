@@ -12,6 +12,25 @@ One real day on the SpringHill Suites and Residence Inn job site, from pulling i
 - **Money:** give ranges, never the exact number. "Between twenty and twenty-five" works. The exact figure stays off camera.
 - **Each part of the day:** "Shoot" is what the camera needs to catch. "Talk through" is what you say about it, your way.
 - **Length:** about 2 to 3 minutes per part, around 10 minutes total.
+- **Teaching stops:** one to three times during the day, stop and teach for a minute. The questions are in "Teaching stops" below.
+- **Where to look:** at the camera or at the videographer. Either works, and mixing it up is fine.
+
+## Teaching stops (one to three, anywhere in the day)
+
+**Shoot:** right after something happens. Sit down on a stack of materials, step into the job trailer, or pull over in the truck. The editor drops these into the day where they fit.
+
+**Talk through, right after something happens:**
+
+- What just happened?
+- Why does it matter?
+- What can someone learn from it?
+
+**Once, near the end of the day:**
+
+- What keeps you building when a job gets this hard?
+- What would you tell someone who wants to build something this big one day?
+
+**Lesson for the viewer:** each stop ends on one thing they can use in their own business.
 
 ## Hook (on site, word for word)
 
@@ -65,7 +84,6 @@ Then I put both of them in the same room. I'll tell you why.
 - Why did you let the first framing crew go?
 - Why did you put the old framer and the new one in the same room?
 - What does a crew that's short on people cost you on a job this size? Give a range.
-- Roughly what does a building this size cost? Land, materials, labor, all in ranges.
 - Tell the story of the hardest call you've had to make with a contractor.
 
 **Lesson for the viewer:** tell them how to know it's time to replace someone, and how to do it without the job stopping.

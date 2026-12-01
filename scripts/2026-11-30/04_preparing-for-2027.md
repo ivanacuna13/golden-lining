@@ -5,7 +5,7 @@ Kush takes the camera through the decisions eight hotels live with next year: wh
 ## Before you film
 
 - **Word for word:** the hook, the close, and the "Say to end it" line in each section. The rest is the real conversation you'd have planning next year, on camera.
-- **Title:** the $\_\_\_ is your portfolio's value. Fill it in before we lock the title.
+- **Title:** the $\_\_\_ is your portfolio's value. Working number: $100M. Tell us if that's off before we lock the title.
 - **Each section:** "The question" is what you're deciding. The prompts are what to talk through. Real numbers where you're comfortable.
 - **Length:** about 2 to 3 minutes a section, around 10 minutes total.
 - Location: Active 150k sq ft project
@@ -90,6 +90,10 @@ And at the end, I'll tell you the one bet I'm making on 2027, and what happens i
 
 - What is the bet, and why now?
 - What happens if you're right? What do you do if you're wrong?
+- If you're not sure what to call the bet, here's what it could be. Is it a pattern you're seeing in the market? What is it, and what are you doing about it?
+- Is it something your competitors don't do that you're about to start doing?
+- Is it interest rates going up or down, and what that changes for you?
+- Is it the next location you're looking at? Why there?
 
 **Lesson for the viewer:** tell them how to pick the one bet for their own year.
 
