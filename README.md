@@ -25,6 +25,12 @@ On September 23, Ivan corrected the framing: **hotels are the vehicle, not the t
 
 | Path | Contents |
 |---|---|
+| `PLAYBOOK.md` | **Start here.** Ivan's rules, how Kush sounds, the current script format, and every lesson learned from past feedback |
+| `CLAUDE.md` | Short instructions for any AI agent working in this repo |
+| `scripts/` | Every script written for Kush: the 9/24 and 10/14 batches (word for word) and the 11/30 batch (prompts) |
+| `calls/` | Notes from planning calls with Kush (Nov 30, 2026: filming trip, his real day, rules for money and people on camera) |
+| `context/sources/` | Kush's hotel-by-hotel background notes from the Amarillo tour |
+| `playbook/` | Archived skill from the word-for-word era, with Ivan's feedback quoted |
 | `CHANNEL_BRAIN.md` | Evidence record of the old channel — what to keep, what to quarantine |
 | `context/` | 12 strategy docs: master index, client profile, ICP profiles, pain points & objections, messaging & verbiage rules, offer & positioning, content pillars & frameworks, funnels & CTA, voice & tone profile, competitive landscape, deliverables roadmap, collection checklist |
 | `transcripts/` | 214 normalized YouTube transcripts (~178K words) |
@@ -90,7 +96,14 @@ Hand this repo to an AI (or a strategist) so it can:
 - 7 hashtag Shorts are missing from the corpus (unrecovered).
 - Related concept work had title-template defects under correction (unverified figures in some draft titles) — treat any numbers in derivative materials as unverified until confirmed by Kush.
 
-## Current state (as of September 24, 2026)
+## Current state (as of November 30, 2026)
+
+- Eight scripts written in two word-for-word batches (Sept 24, Oct 14). The prompt-style ones performed better on camera, so the format changed.
+- Six prompt-style scripts in the Nov 30 batch (`scripts/2026-11-30/`), two of them rebuilt around Kush's real day from the Nov 30 call.
+- Haziel films in Amarillo Thursday Dec 3 to Saturday Dec 5: the remaining long forms, the day in the life, a B-roll library, and a trial of 30 short-form reels (four of next month's long forms swapped out to make room).
+- Open questions for Kush are listed at the end of `PLAYBOOK.md`.
+
+## Earlier state (as of September 24, 2026)
 
 - 10 launch ideas finalized under the "hotels as vehicle" framing — now in this
   repo (`10-ideas/`), each mapped to its winning reference video and thumbnail.
